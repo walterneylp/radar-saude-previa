@@ -1,5 +1,5 @@
-import {renderQualityCharts, renderVinculo} from './quality-charts.mjs?v=a0d1898d02ad';
-import {downloadCsv, metricChart, metricValue, renderApsPayments, renderApsQualityReference, renderEpidemiology, renderMunicipalNetwork, renderProduction, renderSisabProduction} from './metric-chart.mjs?v=050d76cd6e07';
+import {renderQualityCharts, renderVinculo} from './quality-charts.mjs?v=803d4a89187b';
+import {downloadCsv, metricChart, metricValue, renderApsPayments, renderApsQualityReference, renderEpidemiology, renderMunicipalNetwork, renderProduction, renderSisabProduction} from './metric-chart.mjs?v=12162d378cd8';
 
 const number = new Intl.NumberFormat('pt-BR', {maximumFractionDigits: 2});
 const money = new Intl.NumberFormat('pt-BR', {style: 'currency', currency: 'BRL'});
